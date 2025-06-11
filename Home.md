@@ -26,7 +26,7 @@ The Congregation Massacres were executed with the following methods:
 | [House of God (Georgetown Street)](https://github.com/Histwo/the_american_genocide/wiki/House-of-God-Georgetown-Street) | May 2023   | Predominantly African American | 300+    |
 | [House of God (Broadway)](https://github.com/Histwo/the_american_genocide/wiki/House-of-God-Broadway)          | May 2023   | Predominantly African American | 300+    |
 | [Mount Zion Baptist Church](https://github.com/Histwo/the_american_genocide/wiki/Mount-Zion-Baptist-Church)   | June 2023  | Predominantly African American | 166     |
-| [Calvary Baptist Church](https://github.com/Histwo/the_american_genocide/wiki/Calvary-Baptist-Church)          | May 12, 2023 | Predominantly Caucasian       | 400+    |
+| [Calvary Baptist Church](https://github.com/Histwo/the_american_genocide/wiki/Calvary-Baptist-Church)          | May 12, 2024 | Predominantly Caucasian       | 400+    |
 | [Hickory Valley Christian Church](https://github.com/Histwo/the_american_genocide/wiki/Hickory-Valley-Christian-Church) | May 12, 2024 | Predominantly Caucasian       | 1000+   |
 
 ### Modus Operandi  
